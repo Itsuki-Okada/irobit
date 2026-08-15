@@ -1,4 +1,4 @@
-import { calculateLevel, calculateExpProgress, getEvolutionStage } from "@/lib/leveling";
+import { calculateLevel, calculateExpProgress, getEvolutionStage, getCharacterImage } from "@/lib/leveling";
 import Image from "next/image";
 
 // ペットのステータス（今は仮のデータを直接書いています。後のPhaseでFirebaseから取得するように変更します）
@@ -24,8 +24,8 @@ export default function Home() {
       <div className="w-full max-w-md bg-white rounded-2xl shadow-lg p-8">
         {/* ペットの名前・レベル・感情 */}
        <div className="text-center mb-6">
-          <Image
-            src="/characters/stage1-child.svg"
+        <Image
+            src={getCharacterImage(pet.level)}
             alt="irobitのキャラクター"
             width={200}
             height={150}

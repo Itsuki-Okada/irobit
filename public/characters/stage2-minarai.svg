@@ -1,0 +1,43 @@
+<svg width="100%" viewBox="0 0 680 500" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>irobit Lv.11-20 Web見習い</title>
+<desc>ティファニーブルーを基調にした、シルバーのノートPCを持ったAIペットのキャラクター</desc>
+<defs>
+<clipPath id="headClip11"><ellipse cx="340" cy="195" rx="145" ry="115"/></clipPath>
+</defs>
+
+<ellipse cx="232" cy="360" rx="36" ry="46" fill="#8FCFC9" stroke="#1F2A24" stroke-width="3"/>
+<ellipse cx="448" cy="360" rx="36" ry="46" fill="#8FCFC9" stroke="#1F2A24" stroke-width="3"/>
+
+<ellipse cx="340" cy="360" rx="118" ry="105" fill="#8FCFC9" stroke="#1F2A24" stroke-width="3"/>
+
+<ellipse cx="300" cy="450" rx="34" ry="26" fill="#8FCFC9" stroke="#1F2A24" stroke-width="3"/>
+<ellipse cx="380" cy="450" rx="34" ry="26" fill="#8FCFC9" stroke="#1F2A24" stroke-width="3"/>
+
+<g transform="translate(340,375)">
+<path d="M-72 10 L72 10 L62 40 L-62 40 Z" fill="#D9DCDE" stroke="#1F2A24" stroke-width="3.5" stroke-linejoin="round"/>
+<rect x="-64" y="24" width="128" height="6" rx="2" fill="#B7BBBE" stroke="#1F2A24" stroke-width="1.5"/>
+<rect x="-60" y="-46" width="120" height="56" rx="4" fill="#E4E6E8" stroke="#1F2A24" stroke-width="3.5"/>
+<rect x="-50" y="-36" width="100" height="36" fill="#1F2A24"/>
+<circle cx="0" cy="9" r="3" fill="#B7BBBE"/>
+</g>
+
+<ellipse cx="340" cy="195" rx="145" ry="115" fill="#8FCFC9"/>
+<g clip-path="url(#headClip11)">
+<path d="M215 95 Q265 48 322 88 Q302 135 253 155 Q215 135 215 95 Z" fill="#A9D8B5"/>
+<path d="M465 95 Q415 48 358 88 Q378 135 427 155 Q465 135 465 95 Z" fill="#6E8FBF"/>
+</g>
+<ellipse cx="340" cy="195" rx="145" ry="115" fill="none" stroke="#1F2A24" stroke-width="3"/>
+
+<circle cx="258" cy="248" r="29" fill="#F5C9C0"/>
+<circle cx="422" cy="248" r="29" fill="#F5C9C0"/>
+
+<ellipse cx="298" cy="220" rx="23" ry="31" fill="#FFFFFF" stroke="#1F2A24" stroke-width="3"/>
+<ellipse cx="382" cy="220" rx="23" ry="31" fill="#FFFFFF" stroke="#1F2A24" stroke-width="3"/>
+<ellipse cx="298" cy="225" rx="13.5" ry="19" fill="#1F2A24"/>
+<ellipse cx="382" cy="225" rx="13.5" ry="19" fill="#1F2A24"/>
+<circle cx="293" cy="214" r="4" fill="#FFFFFF"/>
+<circle cx="377" cy="214" r="4" fill="#FFFFFF"/>
+
+<path d="M326 272 Q340 280 354 272" fill="none" stroke="#1F2A24" stroke-width="3" stroke-linecap="round"/>
+
+</svg>

@@ -1,0 +1,52 @@
+<svg width="100%" viewBox="0 0 680 500" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>irobit Lv.21-40 Webデザイナー</title>
+<desc>彩度の高いティールを基調にした、カラフルな柄を持つAIペットのキャラクター</desc>
+<defs>
+<clipPath id="headClip14"><ellipse cx="340" cy="185" rx="138" ry="108"/></clipPath>
+</defs>
+
+<ellipse cx="228" cy="360" rx="34" ry="48" fill="#2E9E93" stroke="#1F2A24" stroke-width="3"/>
+<ellipse cx="452" cy="360" rx="34" ry="48" fill="#2E9E93" stroke="#1F2A24" stroke-width="3"/>
+
+<ellipse cx="340" cy="370" rx="105" ry="110" fill="#2E9E93" stroke="#1F2A24" stroke-width="3"/>
+
+<ellipse cx="302" cy="465" rx="30" ry="30" fill="#2E9E93" stroke="#1F2A24" stroke-width="3"/>
+<ellipse cx="378" cy="465" rx="30" ry="30" fill="#2E9E93" stroke="#1F2A24" stroke-width="3"/>
+
+<g transform="translate(226,358) rotate(-12)">
+<path d="M-38 0 Q-42 -26 -12 -32 Q22 -36 36 -12 Q40 6 22 16 Q8 24 -4 15 Q-7 9 -1 4 Q4 1 -1 -4 Q-10 -8 -22 0 Q-36 9 -38 0 Z"
+fill="#EFE3D0" stroke="#1F2A24" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="-22" cy="-18" r="5.5" fill="#E4685D" stroke="#1F2A24" stroke-width="1.8"/>
+<circle cx="-4" cy="-24" r="5.5" fill="#F0B94B" stroke="#1F2A24" stroke-width="1.8"/>
+<circle cx="13" cy="-18" r="5.5" fill="#6E8FBF" stroke="#1F2A24" stroke-width="1.8"/>
+<circle cx="20" cy="-3" r="5.5" fill="#A9D8B5" stroke="#1F2A24" stroke-width="1.8"/>
+</g>
+
+<g transform="translate(454,352) rotate(18)">
+<rect x="-5" y="-6" width="10" height="60" rx="4" fill="#B7BBBE" stroke="#1F2A24" stroke-width="2.5"/>
+<rect x="-6" y="-16" width="12" height="14" rx="2" fill="#6E8FBF" stroke="#1F2A24" stroke-width="2.5"/>
+<path d="M-6 -16 Q0 -34 0 -40 Q0 -34 6 -16 Z" fill="#E4685D" stroke="#1F2A24" stroke-width="2.5" stroke-linejoin="round"/>
+</g>
+
+<ellipse cx="340" cy="185" rx="138" ry="108" fill="#2E9E93"/>
+<g clip-path="url(#headClip14)">
+<path d="M205 90 Q235 45 280 55 Q300 90 270 125 Q235 130 205 90 Z" fill="#F0B94B"/>
+<path d="M300 45 Q340 25 380 50 Q370 85 335 90 Q305 80 300 45 Z" fill="#E4685D"/>
+<path d="M400 55 Q450 45 475 90 Q460 125 420 120 Q395 90 400 55 Z" fill="#6E8FBF"/>
+<path d="M235 130 Q260 155 300 150 Q290 175 250 175 Q220 160 235 130 Z" fill="#A9D8B5"/>
+</g>
+<ellipse cx="340" cy="185" rx="138" ry="108" fill="none" stroke="#1F2A24" stroke-width="3"/>
+
+<circle cx="260" cy="235" r="27" fill="#F5C9C0"/>
+<circle cx="420" cy="235" r="27" fill="#F5C9C0"/>
+
+<ellipse cx="298" cy="208" rx="22" ry="29" fill="#FFFFFF" stroke="#1F2A24" stroke-width="3"/>
+<ellipse cx="382" cy="208" rx="22" ry="29" fill="#FFFFFF" stroke="#1F2A24" stroke-width="3"/>
+<ellipse cx="298" cy="214" rx="13" ry="18" fill="#1F2A24"/>
+<ellipse cx="382" cy="214" rx="13" ry="18" fill="#1F2A24"/>
+<circle cx="293" cy="203" r="4" fill="#FFFFFF"/>
+<circle cx="377" cy="203" r="4" fill="#FFFFFF"/>
+
+<path d="M320 258 Q340 272 360 258" fill="none" stroke="#1F2A24" stroke-width="3" stroke-linecap="round"/>
+
+</svg>

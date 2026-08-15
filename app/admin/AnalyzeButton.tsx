@@ -46,12 +46,12 @@ export default function AnalyzeButton({ article }: Props) {
 
       {error && <p className="text-xs text-red-500 mt-1">{error}</p>}
 
-      {result && (
-        <div className="text-xs bg-zinc-50 rounded p-2 mt-2 space-y-1">
-          <p>カテゴリー: {result.category}</p>
-          <p>重要度: {"★".repeat(result.importance)}</p>
-          <p>獲得EXP: +{result.exp}</p>
-          <p className="italic">「{result.petComment}」</p>
+   {result && (
+        <div className="text-xs bg-zinc-50 rounded p-2 mt-2 space-y-1 text-zinc-800">
+          <p>カテゴリー: <span className="font-semibold">{result.category}</span></p>
+          <p>重要度: <span className="text-amber-500">{"★".repeat(result.importance)}</span></p>
+          <p>獲得EXP: <span className="font-semibold text-emerald-600">+{result.exp}</span></p>
+          <p className="italic text-zinc-600">「{result.petComment}」</p>
         </div>
       )}
     </div>
