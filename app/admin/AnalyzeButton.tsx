@@ -1,9 +1,9 @@
 "use client";
 // このファイルの中身は「ブラウザ側で動く部品」だという宣言です
 // ボタンのクリックなど、ユーザーの操作に反応する処理はこちらに書きます
-
 import { useState } from "react";
 import { analyzeArticleAction } from "./actions";
+import { generatePost } from "@/lib/generatePost";
 import type { Article } from "@/lib/fetchArticles";
 import type { ArticleAnalysis } from "@/lib/analyzeArticle";
 
@@ -53,7 +53,12 @@ export default function AnalyzeButton({ article, onAnalyzed }: Props) {
           <p>重要度: <span className="text-amber-500">{"★".repeat(result.importance)}</span></p>
           <p>獲得EXP: <span className="font-semibold text-emerald-600">+{result.exp}</span></p>
           <p className="italic text-zinc-600">「{result.petComment}」</p>
-        </div>
+
+          {/* 生成された投稿文章のプレビュー */}
+          <div className="bg-white border border-zinc-200 rounded p-3 mt-2 whitespace-pre-wrap text-zinc-700">
+            {generatePost(article, result)}
+          </div>
+      </div>
       )}
     </div>
   );
