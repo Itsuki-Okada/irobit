@@ -2,7 +2,7 @@ import { calculateLevel, calculateExpProgress } from "@/lib/leveling";
 
 // ペットのステータス（今は仮のデータを直接書いています。後のPhaseでFirebaseから取得するように変更します）
 const pet = {
-  name: "WEB太郎",
+  name: "irobit",
   totalExp: 3200,
   level: calculateLevel(3200), // 総EXPから自動計算する
   emotion: "😊", // 現在の感情。後のPhaseで動的に変わるようにします

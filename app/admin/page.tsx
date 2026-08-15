@@ -1,4 +1,5 @@
 import { fetchMdnArticles } from "@/lib/fetchArticles";
+import AnalyzeButton from "./AnalyzeButton";
 
 // このページは、サーバー側でデータを取得してから表示する「サーバーコンポーネント」です
 // (Reactの通常の画面と違い、useStateなどを使わずに直接 async/await が書けます)
@@ -22,13 +23,14 @@ export default async function AdminPage() {
             >
               <h2 className="font-semibold text-zinc-900">{article.title}</h2>
               <p className="text-sm text-zinc-500 mt-1">{article.description}</p>
-              <div className="flex justify-between items-center mt-2">
-                
-                 <a href={article.url} target="_blank" rel="noopener noreferrer" className="text-xs text-blue-600 hover:underline">
+             <div className="flex justify-between items-center mt-2">
+                <a href={article.url} target="_blank" rel="noopener noreferrer" className="text-xs text-blue-600 hover:underline">
                   記事を見る{"→"}
                 </a>
                 <span className="text-xs text-zinc-400">{article.pubDate}</span>
               </div>
+
+              <AnalyzeButton article={article} />
             </div>
           ))}
         </div>

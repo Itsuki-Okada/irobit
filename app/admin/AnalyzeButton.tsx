@@ -1,0 +1,59 @@
+"use client";
+// このファイルの中身は「ブラウザ側で動く部品」だという宣言です
+// ボタンのクリックなど、ユーザーの操作に反応する処理はこちらに書きます
+
+import { useState } from "react";
+import { analyzeArticleAction } from "./actions";
+import type { Article } from "@/lib/fetchArticles";
+import type { ArticleAnalysis } from "@/lib/analyzeArticle";
+
+// この部品が受け取る情報(props)の型
+type Props = {
+  article: Article;
+};
+
+export default function AnalyzeButton({ article }: Props) {
+  // isLoading: 分析中かどうかを覚えておく状態
+  const [isLoading, setIsLoading] = useState(false);
+  // result: 分析結果を覚えておく状態(まだ分析していない時はnull)
+  const [result, setResult] = useState<ArticleAnalysis | null>(null);
+  // error: エラーが起きた場合のメッセージを覚えておく状態
+  const [error, setError] = useState<string | null>(null);
+
+  // ボタンが押された時に実行される関数
+  async function handleClick() {
+    setIsLoading(true);
+    setError(null);
+    try {
+      const analysis = await analyzeArticleAction(article);
+      setResult(analysis);
+    } catch (e) {
+      setError("分析に失敗しました(APIのクレジット残高が原因の可能性があります)");
+    } finally {
+      setIsLoading(false);
+    }
+  }
+
+  return (
+    <div className="mt-2">
+      <button
+        onClick={handleClick}
+        disabled={isLoading}
+        className="text-xs bg-emerald-500 text-white px-3 py-1 rounded-full hover:bg-emerald-600 disabled:opacity-50"
+      >
+        {isLoading ? "分析中..." : "🐶 irobitに分析させる"}
+      </button>
+
+      {error && <p className="text-xs text-red-500 mt-1">{error}</p>}
+
+      {result && (
+        <div className="text-xs bg-zinc-50 rounded p-2 mt-2 space-y-1">
+          <p>カテゴリー: {result.category}</p>
+          <p>重要度: {"★".repeat(result.importance)}</p>
+          <p>獲得EXP: +{result.exp}</p>
+          <p className="italic">「{result.petComment}」</p>
+        </div>
+      )}
+    </div>
+  );
+}
