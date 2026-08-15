@@ -1,4 +1,5 @@
 import { calculateLevel, calculateExpProgress, getEvolutionStage } from "@/lib/leveling";
+import Image from "next/image";
 
 // ペットのステータス（今は仮のデータを直接書いています。後のPhaseでFirebaseから取得するように変更します）
 const pet = {
@@ -22,9 +23,16 @@ export default function Home() {
     <div className="min-h-screen bg-zinc-50 flex items-center justify-center p-6">
       <div className="w-full max-w-md bg-white rounded-2xl shadow-lg p-8">
         {/* ペットの名前・レベル・感情 */}
-        <div className="text-center mb-6">
-          <div className="text-5xl mb-2">{pet.emotion}</div>
-          <h1 className="text-2xl font-bold text-zinc-900">🐶 {pet.name}</h1>
+       <div className="text-center mb-6">
+          <Image
+            src="/characters/stage1-child.svg"
+            alt="irobitのキャラクター"
+            width={200}
+            height={150}
+            className="mx-auto"
+          />
+          <div className="text-3xl -mt-2">{pet.emotion}</div>
+          <h1 className="text-2xl font-bold text-zinc-900">{pet.name}</h1>
           <p className="text-xs text-emerald-600 font-semibold mt-1">
             {getEvolutionStage(pet.level)}
           </p>

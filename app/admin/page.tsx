@@ -1,4 +1,5 @@
-import { fetchMdnArticles } from "@/lib/fetchArticles";
+import { calculateLevel, calculateExpProgress, getEvolutionStage } from "@/lib/leveling";
+import Image from "next/image";
 import AnalyzeButton from "./AnalyzeButton";
 
 // このページは、サーバー側でデータを取得してから表示する「サーバーコンポーネント」です

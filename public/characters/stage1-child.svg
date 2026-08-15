@@ -1,0 +1,35 @@
+<svg width="100%" viewBox="0 0 680 500" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>irobit Lv.1 子ども</title>
+<desc>ティファニーブルーを基調にした、丸い頭と丸いお腹、細長い腕を持つAIペットのキャラクター</desc>
+<defs>
+<clipPath id="headClip7"><ellipse cx="340" cy="195" rx="145" ry="115"/></clipPath>
+</defs>
+
+<ellipse cx="232" cy="360" rx="36" ry="46" fill="#8FCFC9" stroke="#1F2A24" stroke-width="3"/>
+<ellipse cx="448" cy="360" rx="36" ry="46" fill="#8FCFC9" stroke="#1F2A24" stroke-width="3"/>
+
+<ellipse cx="340" cy="360" rx="118" ry="105" fill="#8FCFC9" stroke="#1F2A24" stroke-width="3"/>
+
+<ellipse cx="300" cy="450" rx="34" ry="26" fill="#8FCFC9" stroke="#1F2A24" stroke-width="3"/>
+<ellipse cx="380" cy="450" rx="34" ry="26" fill="#8FCFC9" stroke="#1F2A24" stroke-width="3"/>
+
+<ellipse cx="340" cy="195" rx="145" ry="115" fill="#8FCFC9"/>
+<g clip-path="url(#headClip7)">
+<path d="M215 95 Q265 48 322 88 Q302 135 253 155 Q215 135 215 95 Z" fill="#A9D8B5"/>
+<path d="M465 95 Q415 48 358 88 Q378 135 427 155 Q465 135 465 95 Z" fill="#6E8FBF"/>
+</g>
+<ellipse cx="340" cy="195" rx="145" ry="115" fill="none" stroke="#1F2A24" stroke-width="3"/>
+
+<circle cx="258" cy="248" r="29" fill="#F5C9C0"/>
+<circle cx="422" cy="248" r="29" fill="#F5C9C0"/>
+
+<ellipse cx="298" cy="220" rx="23" ry="31" fill="#FFFFFF" stroke="#1F2A24" stroke-width="3"/>
+<ellipse cx="382" cy="220" rx="23" ry="31" fill="#FFFFFF" stroke="#1F2A24" stroke-width="3"/>
+<ellipse cx="298" cy="227" rx="12.5" ry="17" fill="#1F2A24"/>
+<ellipse cx="382" cy="227" rx="12.5" ry="17" fill="#1F2A24"/>
+<circle cx="293" cy="217" r="3.5" fill="#FFFFFF"/>
+<circle cx="377" cy="217" r="3.5" fill="#FFFFFF"/>
+
+<path d="M320 272 Q330 262 340 272 Q350 262 360 272" fill="none" stroke="#1F2A24" stroke-width="3" stroke-linecap="round"/>
+
+</svg>
