@@ -7,13 +7,13 @@ const pet = {
   level: calculateLevel(3200), // 総EXPから自動計算する
   emotion: "😊", // 現在の感情。後のPhaseで動的に変わるようにします
   emotionText: "今日も元気に学習中！",
-  stats: [
-    { label: "🎨 デザイン", level: 12, exp: 65 }, // exp = 次のレベルまでの進み具合(0〜100の%)
-    { label: "💻 コーディング", level: 15, exp: 40 },
-    { label: "🤖 AI", level: 21, exp: 80 },
-    { label: "🔍 SEO", level: 8, exp: 20 },
-    { label: "🛒 EC", level: 10, exp: 55 },
-    { label: "⚡ トレンド", level: 18, exp: 90 },
+ stats: [
+    { label: "🎨 デザイン", totalExp: 850 },
+    { label: "💻 コーディング", totalExp: 1400 },
+    { label: "🤖 AI", totalExp: 3600 },
+    { label: "🔍 SEO", totalExp: 300 },
+    { label: "🛒 EC", totalExp: 550 },
+    { label: "⚡ トレンド", totalExp: 2900 },
   ],
 };
 
@@ -45,18 +45,20 @@ export default function Home() {
 
         {/* ステータス一覧 */}
         <div className="space-y-4">
-          {pet.stats.map((stat) => (
+        {pet.stats.map((stat) => (
             <div key={stat.label}>
               <div className="flex items-center justify-between mb-1">
                 <span className="text-zinc-700 font-medium text-sm">{stat.label}</span>
-                <span className="text-zinc-900 font-bold text-sm">Lv.{stat.level}</span>
+                <span className="text-zinc-900 font-bold text-sm">
+                  Lv.{calculateLevel(stat.totalExp)}
+                </span>
               </div>
               {/* 経験値バー：外側の枠 */}
               <div className="w-full bg-zinc-200 rounded-full h-2.5">
                 {/* 経験値バー：進み具合を表す部分。widthを%で指定して長さを変える */}
                 <div
                   className="bg-emerald-500 h-2.5 rounded-full"
-                  style={{ width: `${stat.exp}%` }}
+                  style={{ width: `${calculateExpProgress(stat.totalExp)}%` }}
                 ></div>
               </div>
             </div>
