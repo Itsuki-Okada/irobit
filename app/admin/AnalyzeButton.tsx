@@ -10,9 +10,10 @@ import type { ArticleAnalysis } from "@/lib/analyzeArticle";
 // この部品が受け取る情報(props)の型
 type Props = {
   article: Article;
+  onAnalyzed: (analysis: ArticleAnalysis) => void;
 };
 
-export default function AnalyzeButton({ article }: Props) {
+export default function AnalyzeButton({ article, onAnalyzed }: Props) {
   // isLoading: 分析中かどうかを覚えておく状態
   const [isLoading, setIsLoading] = useState(false);
   // result: 分析結果を覚えておく状態(まだ分析していない時はnull)
@@ -27,13 +28,13 @@ export default function AnalyzeButton({ article }: Props) {
     try {
       const analysis = await analyzeArticleAction(article);
       setResult(analysis);
+      onAnalyzed(analysis); // 親コンポーネントに、分析結果を通知する
     } catch (e) {
       setError("分析に失敗しました(APIのクレジット残高が原因の可能性があります)");
     } finally {
       setIsLoading(false);
     }
   }
-
   return (
     <div className="mt-2">
       <button
