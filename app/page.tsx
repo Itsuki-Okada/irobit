@@ -1,8 +1,10 @@
+import { calculateLevel, calculateExpProgress } from "@/lib/leveling";
+
 // ペットのステータス（今は仮のデータを直接書いています。後のPhaseでFirebaseから取得するように変更します）
 const pet = {
   name: "WEB太郎",
-  level: 18,
   totalExp: 3200,
+  level: calculateLevel(3200), // 総EXPから自動計算する
   emotion: "😊", // 現在の感情。後のPhaseで動的に変わるようにします
   emotionText: "今日も元気に学習中！",
   stats: [
@@ -25,8 +27,21 @@ export default function Home() {
           <h1 className="text-2xl font-bold text-zinc-900">🐶 {pet.name}</h1>
           <p className="text-zinc-500 mt-1">Lv.{pet.level}</p>
           <p className="text-sm text-zinc-400 mt-1">総EXP: {pet.totalExp}</p>
+
+          {/* 次のレベルまでの進み具合バー */}
+          <div className="w-full bg-zinc-200 rounded-full h-2 mt-3">
+            <div
+              className="bg-amber-400 h-2 rounded-full"
+              style={{ width: `${calculateExpProgress(pet.totalExp)}%` }}
+            ></div>
+          </div>
+          <p className="text-xs text-zinc-400 mt-1">
+            次のLvまで {calculateExpProgress(pet.totalExp)}%
+          </p>
+
           <p className="text-sm text-zinc-500 mt-2 italic">「{pet.emotionText}」</p>
         </div>
+      
 
         {/* ステータス一覧 */}
         <div className="space-y-4">
