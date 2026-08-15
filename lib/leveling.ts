@@ -35,3 +35,13 @@ export function calculateExpProgress(totalExp: number): number {
 
   return progressPercent;
 }
+
+// レベルに応じて、ペットの進化段階(呼び名)を返す関数
+export function getEvolutionStage(level: number): string {
+  if (level <= 10) return "子ども";
+  if (level <= 20) return "Web見習い";
+  if (level <= 40) return "Webデザイナー";
+  if (level <= 60) return "Webエンジニア";
+  if (level <= 80) return "Webマスター";
+  return "Web神";
+}
